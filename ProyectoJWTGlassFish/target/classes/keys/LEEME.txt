@@ -1,0 +1,1 @@
+Coloque aquí privateKey.pem y publicKey.pem generadas con OpenSSL. No compartir la llave privada.
